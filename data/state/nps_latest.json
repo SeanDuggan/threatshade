@@ -1,0 +1,24 @@
+{
+  "fetched": "2026-11-30",
+  "quarter": "Q3 2026",
+  "sites": [
+    {
+      "licensee": "Alert Packaging Limited",
+      "county": "Wicklow",
+      "sector": "Surface Coating",
+      "issue": "Emissions to air & odour management"
+    },
+    {
+      "licensee": "Arrow Group",
+      "county": "Kildare",
+      "sector": "Food & Drink",
+      "issue": "Odour management"
+    },
+    {
+      "licensee": "North Cork Co-Op Creameries Limited",
+      "county": "Cork",
+      "sector": "Food & Drink",
+      "issue": "Emissions to water & WWTP Operation"
+    }
+  ]
+}
