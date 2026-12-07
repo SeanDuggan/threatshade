@@ -169,10 +169,8 @@
   var NATIVE_LIST = "oak, birch, alder, ash, Scots pine, hazel, holly, yew, rowan, willow, elm and hawthorn";
   var TREE_LAYERS = [
     { key: "sitka", url: "data/sitka-grid.json", show: "Show Sitka spruce plantations", hide: "Hide Sitka spruce plantations",
-      about: "sitka-about",
       intro: "Hectares of Sitka spruce in state (Coillte) and private forests, added up in hexagons about 5.6 km across. Mixed plots count only their Sitka share." },
     { key: "native", url: "data/native-grid.json", show: "Show native trees", hide: "Hide native trees",
-      about: null,
       intro: "Hectares of native Irish tree species (" + NATIVE_LIST + ") in state (Coillte) and private forests, added up in hexagons about 5.6 km across. This counts native trees, many of them planted in recent decades, not old native woodland. Broadleaf mixes whose species are not recorded are left out, so it is an undercount." }
   ];
   var TREE_STEPS = [10, 50, 200, 500];
@@ -216,10 +214,7 @@
       btn.setAttribute("aria-pressed", String(on));
       btn.textContent = on ? cfg.hide : cfg.show;
       treeGroups[cfg.key].setAttribute("class", "tree-layer " + cfg.key + (on ? " on" : ""));
-      [keyEl, cfg.about && document.getElementById(cfg.about)].forEach(function (el) {
-        if (!el) return;
-        if (on) el.removeAttribute("hidden"); else el.setAttribute("hidden", "hidden");
-      });
+      if (on) keyEl.removeAttribute("hidden"); else keyEl.setAttribute("hidden", "hidden");
     }
     treeSetters[cfg.key] = setOn;
     btn.addEventListener("click", function () {

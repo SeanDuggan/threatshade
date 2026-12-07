@@ -63,18 +63,14 @@ class _Text(HTMLParser):
             key = "Threat levels"
         elif tag == "tr":
             key = "Method table row"
-        elif tag == "li" and self.stack and self.stack[-1][0] == "sitka":
-            key = "Sitka panel point"
-        if a.get("id") == "sitka-about":
-            self.stack.append(("sitka", tag, []))
-        elif key:
+        if key:
             self.stack.append((key, tag, []))
 
     def handle_endtag(self, tag):
         if self.stack and self.stack[-1][1] == tag:
             key, _, buf = self.stack.pop()
             text = re.sub(r"\s+", " ", "".join(buf)).strip()
-            if key != "sitka" and text:
+            if text:
                 self.found.setdefault(key, []).append(text)
             if self.stack:
                 self.stack[-1][2].append(" " + text + " ")

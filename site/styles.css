@@ -168,7 +168,6 @@ footer a{color:#f9f9f9}
   .chip{padding:9px 12px;min-height:40px}
   .chips{gap:8px}
   .reset{padding:10px 0}
-  .sitka-about{padding:4px 12px 14px}
   .panel h2{font-size:19px;flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
@@ -213,13 +212,6 @@ footer a{color:#f9f9f9}
 .tree-key p{margin:6px 0 0}
 .tree-swatches{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .tree-swatches i.sw{display:inline-block;width:12px;height:12px;border-radius:0;margin-right:5px;vertical-align:-2px}
-.sitka-about{padding:4px 16px 16px;font-size:13px;border-top:1px solid var(--line)}
-.sitka-about[hidden]{display:none}
-.sitka-about h3{font-family:var(--display);color:#1f6b3a;font-size:16px;margin:12px 0 6px}
-.sitka-about p{margin:0 0 8px}
-.sitka-about ul{margin:0;padding-left:18px}
-.sitka-about li{margin:0 0 8px}
-.sitka-about a{color:#1f6b3a}
 .srcbox > summary{list-style:none;cursor:pointer}
 .srcbox > summary::-webkit-details-marker{display:none}
 .srcbox > summary h2.sec{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:0}
