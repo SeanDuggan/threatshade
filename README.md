@@ -2,7 +2,7 @@
 
 A static web app that ranks Ireland's worst polluters on a map and a scoreboard, using public records: EU ETS carbon figures, the EPA's National Priority Sites list, EPA and DPP prosecutions, wastewater reports and habitat sensitivity. Every score links to its sources.
 
-There is no server, database, login or form: just HTML, CSS, JavaScript and JSON, served by Cloudflare Pages. QA: https://threatshadeqa.pages.dev.
+There is no server, database, login or form: just HTML, CSS, JavaScript and JSON, served by Cloudflare Pages at https://www.threatshade.com (threatshade.com redirects there).
 
 ## Layout
 
@@ -48,17 +48,13 @@ The repository is public. `main` is protected: changes go through a pull request
 
 ## Deploy
 
-Cloudflare Pages builds from `main` with no build command and output directory `site`, so only `site/` is published (a test fails if any Markdown file lands there). Check the headers after a deploy with `curl -sI https://threatshadeqa.pages.dev/`.
+Cloudflare Pages builds from `main` with no build command and output directory `site`, so only `site/` is published (a test fails if any Markdown file lands there). Check the headers after a deploy with `curl -sI https://www.threatshade.com/`.
 
 ## Legal review and corrections
 
 `python3 scripts/claims_register.py` writes `reports/claims-register.md` and `.csv`: every organisation's score, badges (with the rule behind each), evidence and sources, the site-wide wording, and open questions for the reviewer. `reports/` is git-ignored, so the register stays off the public repository.
 
 Corrections and replies from listed organisations go to info@threatshade.com and are handled as described on `site/corrections.html`; every change is added to the log on that page. Security reports go to security@threatshade.com.
-
-## Before going public
-
-- Legal review of every claim, badge and the method wording; keep the QA site (threatshadeqa.pages.dev) behind Cloudflare Access until then.
 
 ## Licence
 

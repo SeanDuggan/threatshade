@@ -49,4 +49,4 @@ If you act in good faith, follow this policy, avoid harming users, data or
 availability, and only test as much as you need to show the problem, we will
 not take legal action against you or ask anyone else to.
 
-This file is linked from https://threatshade.com/.well-known/security.txt
+This file is linked from https://www.threatshade.com/.well-known/security.txt
